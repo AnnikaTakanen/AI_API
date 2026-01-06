@@ -1,0 +1,30 @@
+# Virtuaaliympäristöt
+.venv/
+env/
+venv/
+ENV/
+
+# Henkilökohtaiset/ympäristökohtaiset tiedostot
+.env
+.env.*
+
+# Editorien/metatyökalujen roskat
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Käännetyt tiedostot ja roskat
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# LibreOffice väliaikaiset
+*.~lock.*
+
+# Muut mahdolliset
+.DS_Store
+Thumbs.db
+

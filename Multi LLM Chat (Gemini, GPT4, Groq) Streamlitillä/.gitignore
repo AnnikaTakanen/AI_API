@@ -1,0 +1,38 @@
+# Python/Streamlit -projekti .gitignore
+
+# Virtuaaliympäristöt
+venv/
+.env/
+.venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editorien/metatiedostot
+.vscode/
+.idea/
+*.swp
+
+# Jupyter Notebook -checkpointit
+.ipynb_checkpoints/
+
+# Streamlit-secrets
+.streamlit/secrets.toml
+
+# Ympäristömuuttujatiedostot
+.env
+.env.*
+
+# Testi/tilapäistiedostot
+*.log
+*.tmp
+.DS_Store
+
+# Käyttöjärjestelmän piilotiedostot
+Thumbs.db
+
+# Muut mahdolliset sensitive-tiedostot
+*.bak

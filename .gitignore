@@ -1,0 +1,79 @@
+# Yleiset
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.log
+
+# Virtuaaliympäristöt ja paketit
+venv/
+.venv/
+**/.venv/
+env/
+**/.venv/
+**/venv/
+.venv-backup-*/
+**/.venv-backup-*/
+.env
+**/.env
+.conda/
+.mypy_cache/
+.pytest_cache/
+
+# Jupyter ja analytiikka
+.ipynb_checkpoints/
+.prof/
+
+# Streamlit ja salaisuudet
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# Ympäristömuuttujat ja avaimet
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Node ja frontendiin liittyvät
+node_modules/
+dist/
+build/
+.cache/
+.npmrc
+.yarn/*
+.pnp.*
+.vite/
+.next/
+out/
+
+# Editorien ja projektiasetusten roskat
+.vscode/
+.idea/
+*.swp
+
+# Testikannet ja väliaikaiset
+coverage/
+htmlcov/
+.tox/
+.pyre/
+.merged_tmp/
+tmp/
+temp/
+
+# Dockerin generoidut
+**/.dockerignore~
+docker-compose.override.yml
+
+# SQLite paikallinen kehitys
+*.sqlite3
+*.db
+
+# Raporttigeneroinnin väliaikaistiedostot
+reports/*.tmp

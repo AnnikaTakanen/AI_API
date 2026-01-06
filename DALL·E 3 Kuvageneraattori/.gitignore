@@ -1,0 +1,17 @@
+Python virtual environment
+Estää virtuaaliympäristön kansiota päätymästä Gitiin
+
+venv/
+Environment variables
+Estää API-avaimia sisältävän .env-tiedoston päätymisen Gitiin
+
+.env
+Python cache
+Estää väliaikaiset Python-tiedostot
+
+pycache/
+*.pyc
+Streamlit config
+Estää paikalliset Streamlit-asetukset
+
+.streamlit/

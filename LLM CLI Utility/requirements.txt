@@ -1,0 +1,8 @@
+markitdown
+openai
+python-dotenv
+requests
+readability-lxml
+html2text
+beautifulsoup4
+lxml
